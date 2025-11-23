@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RandomChoiceApplication</string>
+    <string name="window_title_text_size">40</string>
+    <string name="card_title_text_size">28</string>
+    <string name="card_under_text_size">16</string>
+    <string name="height_of_lazy_row">80</string>
+</resources>
